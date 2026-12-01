@@ -1,0 +1,17 @@
+# ESP-IDF build & generated artifacts
+build/
+build_*/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# IDE & editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
